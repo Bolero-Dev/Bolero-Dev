@@ -2,17 +2,12 @@
      it renders at the top of github.com/Bolero-Dev. -->
 
 # Liza Sloane
+# QA Engineer (manual and automation) · iOS Developer
+Portland, Oregon · available now for contract or full-time · remote or Portland-metro
 
-**QA Automation Engineer · iOS Developer**
+I build software that respects the person using it, and I test it the same way. The goal isn't a bug count. It's an app flow that feels effortless and intuitive, where nothing makes the user stop and think about the software instead of what they came to do.
 
-I build software that respects the person using it, and I test it like
-someone's day depends on it — because someone's usually does.
-
-My job in one sentence: I find out how software fails before it gets the
-chance to fail on you. I did that for two years at Intel (via Cinder) on a
-publicly shipped product, before that at Sorenson Communications testing iOS
-apps, and these days I do it for my own work — including an app I built,
-shipped, and maintain on the App Store.
+Catching failures before they ship is part of that, but it's the smaller part. Most of the work is keeping an existing system clear: noticing where it has gotten crowded or outdated, cleaning that up, and planning the repairs and refactors before anything turns into an emergency. I did that for two years at Intel (via Cinder) on a shipped product, before that at Sorenson Communications on iOS apps, and now on my own work, including an app I built, shipped, and maintain on the App Store.
 
 ## The garden
 
