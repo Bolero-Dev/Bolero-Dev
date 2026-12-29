@@ -37,11 +37,6 @@ became a filing system.
   plant. A quiet breathing-and-journaling app, live on the
   [App Store](https://apps.apple.com/us/app/unwind-breathe-recenter/id6780092148).
   No account, no cloud, no data collection.
-- **[ACB Thesis](https://github.com/Bolero-Dev/ACB-Thesis)** — independent
-  research on how language models handle ambiguity when the stakes are high,
-  tested across four model families.
-- **Companion Plant** — the biggest one, and the one I can't show you yet.
-  Private repo, patent pending. Demo available on request.
 
 Every public repo above has a test suite running in CI. I believe stable and
 maintainable code is the backbone behind every great application, so I code
